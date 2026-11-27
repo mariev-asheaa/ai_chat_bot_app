@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ai_chat_bot/features/chat_feature/presentation/views/chat_view.dart';
+import 'package:ai_chat_bot/features/splash_feature/presentation/views/splash_view.dart';
 
 import 'core/di/get_it_setup.dart';
 
@@ -19,7 +19,7 @@ class AiChatBot extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFF1A1B23),
         primaryColor: const Color(0xFF10A37F),
       ),
-      home: const ChatView(),
+      home: const SplashView(),
     );
   }
 }
