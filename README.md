@@ -14,7 +14,8 @@ The app provides a simple way to ask questions and receive AI-generated answers 
 - Local chat-history functionality using Hive.
 - Retry handling for selected temporary network failures.
 - Markdown response rendering.
-  
+- Comprehensive testing using unit tests, widget tests, and integration tests to verify business logic, UI behavior, and end-to-end chat flows.
+
 ## 2. Screenshots
 
 ![AI Chat Bot](ai%20chat%20bot.png)
